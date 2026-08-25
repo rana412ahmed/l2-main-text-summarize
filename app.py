@@ -18,7 +18,7 @@ if st.button(" لخّص!"):
             language = "العربية" if arabic_letters > 5 else "الإنجليزية"
 
             response = client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=[
                     {"role": "system", "content": f"You are a helpful assistant for kids. Summarize the text in 3-4 simple sentences. You MUST respond in {language} only."},
                     {"role": "user", "content": text}
